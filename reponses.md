@@ -3,7 +3,7 @@
 <th>Écran</th>	<th>Abréviation dans la classe</th>	<th>Largeur minimale</th>
 </tr>
 <tr>
-<td>Très petit (téléphone)</td>	<td>Aucun</td>	<td>576px </td>
+<td>Très petit (téléphone)</td>	<td>Aucun</td>	<td> < 576px </td>
 </tr>
 <tr>
 <td>Petit</td>	<td>sm</td>	<td>≥576px</td>

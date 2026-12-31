@@ -96,7 +96,7 @@ Partie D
 D2/
 
 
-Seconde façon pour centrer la ligne 1 sans décalage (offset-4) : utiliser justify-content-center sur la .row (<div class="row justify-content-center">) avec <div class="col-4">.
+Seconde façon pour centrer la ligne 1 sans décalage (offset-4) : utiliser justify-content-center sur la .row (< div class="row justify-content-center">) avec < div class="col-4">.
 
 
 D3/
